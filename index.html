@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FusionAI – SaaS & AI Agent Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">FusionAI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#integrations">Integrations</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#blog">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">Log in</a>
+        <a href="#" class="btn btn-primary">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#integrations">Integrations</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#blog">Blog</a>
+      <a href="#" class="btn btn-primary mt-2">Get Started Free</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Introducing FusionAI 2.0 — Now with multi-agent workflows</span>
+        <span class="badge-arrow">→</span>
+      </div>
+      <h1 class="hero-title">
+        Automate smarter with<br />
+        <span class="gradient-text">AI-powered agents</span>
+      </h1>
+      <p class="hero-sub">
+        Build, deploy, and scale intelligent workflows without writing a single line of code.
+        Connect your tools, chat with AI agents, and let automation do the rest.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary btn-lg">Start for free <span>→</span></a>
+        <a href="#" class="btn btn-outline btn-lg">
+          <span class="play-icon">▶</span> Watch demo
+        </a>
+      </div>
+      <p class="hero-note">No credit card required · Free plan forever · 5-min setup</p>
+
+      <div class="hero-visual">
+        <div class="dashboard-mockup">
+          <div class="mockup-topbar">
+            <div class="mockup-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="mockup-title">FusionAI — Workflow Builder</div>
+            <div class="mockup-actions">
+              <span class="mockup-pill">● Live</span>
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-sidebar">
+              <div class="sidebar-item active">
+                <span class="si-icon">⬡</span> Workflows
+              </div>
+              <div class="sidebar-item">
+                <span class="si-icon">◎</span> Analytics
+              </div>
+              <div class="sidebar-item">
+                <span class="si-icon">⬖</span> Agents
+              </div>
+              <div class="sidebar-item">
+                <span class="si-icon">⊞</span> Integrations
+              </div>
+              <div class="sidebar-item">
+                <span class="si-icon">◷</span> History
+              </div>
+            </div>
+            <div class="mockup-canvas">
+              <div class="workflow-nodes">
+                <div class="wf-node trigger">
+                  <div class="wf-node-icon">⚡</div>
+                  <div class="wf-node-label">Trigger<br /><small>New Lead</small></div>
+                </div>
+                <div class="wf-connector"></div>
+                <div class="wf-node ai">
+                  <div class="wf-node-icon">✦</div>
+                  <div class="wf-node-label">AI Agent<br /><small>Classify</small></div>
+                </div>
+                <div class="wf-connector"></div>
+                <div class="wf-node action">
+                  <div class="wf-node-icon">✉</div>
+                  <div class="wf-node-label">Send Email<br /><small>Notify team</small></div>
+                </div>
+                <div class="wf-connector"></div>
+                <div class="wf-node action">
+                  <div class="wf-node-icon">📊</div>
+                  <div class="wf-node-label">Update CRM<br /><small>Salesforce</small></div>
+                </div>
+              </div>
+              <div class="mockup-chat">
+                <div class="chat-message bot">
+                  <span class="chat-avatar">✦</span>
+                  <span>I've classified the lead as high-priority and notified your sales team.</span>
+                </div>
+                <div class="chat-message user">
+                  <span>Can you also schedule a follow-up for tomorrow at 9am?</span>
+                  <span class="chat-avatar user-avatar">U</span>
+                </div>
+                <div class="chat-input-row">
+                  <input type="text" placeholder="Ask your AI agent anything…" readonly />
+                  <button class="chat-send">→</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="trusted">
+    <div class="container">
+      <p class="trusted-label">Trusted by teams at</p>
+      <div class="logos-track">
+        <div class="logos-inner">
+          <span class="logo-item">Notion</span>
+          <span class="logo-item">Linear</span>
+          <span class="logo-item">Vercel</span>
+          <span class="logo-item">Stripe</span>
+          <span class="logo-item">Figma</span>
+          <span class="logo-item">Loom</span>
+          <span class="logo-item">Airtable</span>
+          <span class="logo-item">Webflow</span>
+          <!-- duplicate for infinite scroll -->
+          <span class="logo-item">Notion</span>
+          <span class="logo-item">Linear</span>
+          <span class="logo-item">Vercel</span>
+          <span class="logo-item">Stripe</span>
+          <span class="logo-item">Figma</span>
+          <span class="logo-item">Loom</span>
+          <span class="logo-item">Airtable</span>
+          <span class="logo-item">Webflow</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Features</span>
+        <h2 class="section-title">Everything you need to<br /><span class="gradient-text">automate at scale</span></h2>
+        <p class="section-sub">From simple triggers to complex multi-step AI pipelines — FusionAI has you covered.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card feature-card-large">
+          <div class="fc-tag">Workflow</div>
+          <h3>Drag-and-drop automation builder</h3>
+          <p>Build multi-step workflows visually in minutes. Combine triggers, AI actions, conditionals, and app connectors without code.</p>
+          <div class="fc-visual wf-visual">
+            <div class="mini-flow">
+              <div class="mf-node purple">⚡ Trigger</div>
+              <div class="mf-arrow">→</div>
+              <div class="mf-node blue">✦ AI Action</div>
+              <div class="mf-arrow">→</div>
+              <div class="mf-node green">✓ Done</div>
+            </div>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="fc-tag">AI Agents</div>
+          <h3>Chat with AI to run tasks</h3>
+          <p>Deploy conversational agents that can query data, draft content, and take actions across your connected apps.</p>
+          <div class="fc-visual chat-visual">
+            <div class="mini-chat">
+              <div class="mc-msg bot">✦ Summarize last week's leads for me.</div>
+              <div class="mc-msg user">Found 42 leads — 18 high priority.</div>
+            </div>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="fc-tag">Analytics</div>
+          <h3>Real-time dashboards</h3>
+          <p>Surface trends, bottlenecks, and ROI at a glance with live dashboards built automatically from your workflow data.</p>
+          <div class="fc-visual chart-visual">
+            <div class="mini-chart">
+              <div class="chart-bar" style="height:40%"></div>
+              <div class="chart-bar" style="height:65%"></div>
+              <div class="chart-bar" style="height:50%"></div>
+              <div class="chart-bar" style="height:80%"></div>
+              <div class="chart-bar" style="height:60%"></div>
+              <div class="chart-bar" style="height:90%"></div>
+              <div class="chart-bar active" style="height:75%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="fc-tag">Security</div>
+          <h3>Enterprise-grade security</h3>
+          <p>SOC 2 Type II certified, end-to-end encryption, SSO, and fine-grained role-based permissions for your whole team.</p>
+          <div class="fc-visual security-visual">
+            <div class="shield-icon">🛡</div>
+            <div class="security-badges">
+              <span>SOC 2</span><span>GDPR</span><span>HIPAA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW -->
+  <section class="workflow-section section" id="workflow">
+    <div class="container">
+      <div class="workflow-inner">
+        <div class="workflow-text">
+          <span class="section-tag">Workflow Automation</span>
+          <h2 class="section-title">Build powerful workflows<br /><span class="gradient-text">in minutes, not weeks</span></h2>
+          <p class="section-sub">Connect any app, set up triggers, and let AI handle the logic. From lead routing to data enrichment — automate it all without engineering help.</p>
+          <ul class="workflow-list">
+            <li>
+              <span class="wl-icon">⚡</span>
+              <div>
+                <strong>Event-driven triggers</strong>
+                <p>Start workflows from webhooks, schedules, form submissions, or app events.</p>
+              </div>
+            </li>
+            <li>
+              <span class="wl-icon">✦</span>
+              <div>
+                <strong>AI-powered decision nodes</strong>
+                <p>Use LLMs to classify, extract, summarize, and route data mid-workflow.</p>
+              </div>
+            </li>
+            <li>
+              <span class="wl-icon">⊞</span>
+              <div>
+                <strong>200+ app integrations</strong>
+                <p>Connect Slack, HubSpot, Salesforce, Notion, Gmail, and more with one click.</p>
+              </div>
+            </li>
+          </ul>
+          <a href="#" class="btn btn-primary mt-4">Explore workflows →</a>
+        </div>
+        <div class="workflow-visual">
+          <div class="flow-card">
+            <div class="flow-header">
+              <span class="flow-title">Lead Qualification</span>
+              <span class="flow-status">● Running</span>
+            </div>
+            <div class="flow-steps">
+              <div class="flow-step done">
+                <div class="fs-num">1</div>
+                <div class="fs-content">
+                  <strong>New form submission</strong>
+                  <span>Webflow form → received</span>
+                </div>
+                <span class="fs-check">✓</span>
+              </div>
+              <div class="flow-line"></div>
+              <div class="flow-step done">
+                <div class="fs-num">2</div>
+                <div class="fs-content">
+                  <strong>Enrich with Clearbit</strong>
+                  <span>Company data fetched</span>
+                </div>
+                <span class="fs-check">✓</span>
+              </div>
+              <div class="flow-line"></div>
+              <div class="flow-step active">
+                <div class="fs-num">3</div>
+                <div class="fs-content">
+                  <strong>AI scoring agent</strong>
+                  <span>Scoring lead quality…</span>
+                </div>
+                <span class="fs-loader"></span>
+              </div>
+              <div class="flow-line dim"></div>
+              <div class="flow-step pending">
+                <div class="fs-num">4</div>
+                <div class="fs-content">
+                  <strong>Notify sales via Slack</strong>
+                  <span>Waiting…</span>
+                </div>
+              </div>
+              <div class="flow-line dim"></div>
+              <div class="flow-step pending">
+                <div class="fs-num">5</div>
+                <div class="fs-content">
+                  <strong>Add to HubSpot</strong>
+                  <span>Waiting…</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYTICS -->
+  <section class="analytics-section section" id="analytics">
+    <div class="container">
+      <div class="analytics-inner">
+        <div class="analytics-visual">
+          <div class="analytics-card">
+            <div class="ac-header">
+              <span class="ac-title">Workflow Performance</span>
+              <div class="ac-period">Last 7 days ▾</div>
+            </div>
+            <div class="ac-stats">
+              <div class="ac-stat">
+                <span class="ac-num">12,480</span>
+                <span class="ac-label">Runs</span>
+                <span class="ac-delta positive">↑ 24%</span>
+              </div>
+              <div class="ac-stat">
+                <span class="ac-num">98.4%</span>
+                <span class="ac-label">Success Rate</span>
+                <span class="ac-delta positive">↑ 2.1%</span>
+              </div>
+              <div class="ac-stat">
+                <span class="ac-num">1.2s</span>
+                <span class="ac-label">Avg. Runtime</span>
+                <span class="ac-delta negative">↓ 0.3s</span>
+              </div>
+            </div>
+            <div class="ac-graph">
+              <svg viewBox="0 0 300 80" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="lineGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#a855f7" stop-opacity="0.4"/>
+                    <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0,60 C30,50 60,30 90,35 C120,40 150,20 180,15 C210,10 240,25 270,18 L300,10 L300,80 L0,80 Z" fill="url(#lineGrad)"/>
+                <path d="M0,60 C30,50 60,30 90,35 C120,40 150,20 180,15 C210,10 240,25 270,18 L300,10" fill="none" stroke="#a855f7" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="ac-breakdown">
+              <div class="acb-item">
+                <span class="acb-dot purple"></span>
+                <span>AI workflows</span>
+                <span class="acb-val">8,312</span>
+              </div>
+              <div class="acb-item">
+                <span class="acb-dot blue"></span>
+                <span>Data sync</span>
+                <span class="acb-val">3,104</span>
+              </div>
+              <div class="acb-item">
+                <span class="acb-dot green"></span>
+                <span>Notifications</span>
+                <span class="acb-val">1,064</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="analytics-text">
+          <span class="section-tag">Analytics</span>
+          <h2 class="section-title">Real-time insights,<br /><span class="gradient-text">zero guesswork</span></h2>
+          <p class="section-sub">Every workflow run is tracked and visualized. Spot bottlenecks before they cost you, and prove ROI to stakeholders instantly.</p>
+          <ul class="workflow-list">
+            <li>
+              <span class="wl-icon">◎</span>
+              <div>
+                <strong>Live run monitoring</strong>
+                <p>Watch every workflow execution in real-time with step-by-step logs.</p>
+              </div>
+            </li>
+            <li>
+              <span class="wl-icon">📊</span>
+              <div>
+                <strong>Custom dashboards</strong>
+                <p>Drag-and-drop widgets to build the exact view your team needs.</p>
+              </div>
+            </li>
+            <li>
+              <span class="wl-icon">🔔</span>
+              <div>
+                <strong>Smart alerts</strong>
+                <p>Get Slack or email alerts when error rates spike or SLAs are at risk.</p>
+              </div>
+            </li>
+          </ul>
+          <a href="#" class="btn btn-primary mt-4">View analytics demo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRATIONS -->
+  <section class="integrations-section section" id="integrations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Integrations</span>
+        <h2 class="section-title">Works with the tools<br /><span class="gradient-text">your team already uses</span></h2>
+        <p class="section-sub">One-click connectors and an open API keep everything in sync — no custom code required.</p>
+      </div>
+      <div class="integrations-grid">
+        <div class="int-card"><span class="int-icon">💬</span><span>Slack</span></div>
+        <div class="int-card"><span class="int-icon">📧</span><span>Gmail</span></div>
+        <div class="int-card"><span class="int-icon">📊</span><span>HubSpot</span></div>
+        <div class="int-card"><span class="int-icon">☁️</span><span>Salesforce</span></div>
+        <div class="int-card"><span class="int-icon">📝</span><span>Notion</span></div>
+        <div class="int-card"><span class="int-icon">🗃️</span><span>Airtable</span></div>
+        <div class="int-card"><span class="int-icon">📅</span><span>Google Calendar</span></div>
+        <div class="int-card"><span class="int-icon">🔧</span><span>Zapier</span></div>
+        <div class="int-card"><span class="int-icon">🐙</span><span>GitHub</span></div>
+        <div class="int-card"><span class="int-icon">🎯</span><span>Linear</span></div>
+        <div class="int-card"><span class="int-icon">💳</span><span>Stripe</span></div>
+        <div class="int-card int-card-more"><span>+189 more</span></div>
+      </div>
+      <div class="int-cta">
+        <a href="#" class="btn btn-outline">Browse all integrations →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">Loved by <span class="gradient-text">10,000+ teams</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"FusionAI cut our lead response time from 4 hours to 4 minutes. The AI scoring agent alone saved us 20 hours a week."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: #7c3aed;">SR</div>
+            <div>
+              <strong>Sarah R.</strong>
+              <span>Head of Growth, Accord</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card testi-card-featured">
+          <div class="testi-stars">★★★★★</div>
+          <p>"We replaced three separate tools with FusionAI. The workflow builder is incredibly intuitive and the AI agents genuinely understand our data."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: #2563eb;">JM</div>
+            <div>
+              <strong>James M.</strong>
+              <span>CTO, Stealth Startup</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Setup took less than 10 minutes and we had our first workflow running the same day. The Slack and Salesforce integrations are flawless."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: #059669;">AL</div>
+            <div>
+              <strong>Anika L.</strong>
+              <span>Operations Lead, Mesh</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing-section section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Simple, transparent<br /><span class="gradient-text">pricing</span></h2>
+        <p class="section-sub">Start free. Scale as you grow. No hidden fees, no per-seat surprises.</p>
+        <div class="pricing-toggle">
+          <span class="pt-label active" id="monthlyLabel">Monthly</span>
+          <button class="toggle-switch" id="billingToggle" aria-label="Toggle billing period">
+            <span class="toggle-thumb" id="toggleThumb"></span>
+          </button>
+          <span class="pt-label" id="annualLabel">Annual <span class="save-badge">Save 20%</span></span>
+        </div>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="pc-header">
+            <span class="pc-plan">Free</span>
+            <div class="pc-price">
+              <span class="pc-amount" data-monthly="$0" data-annual="$0">$0</span>
+              <span class="pc-period">/ month</span>
+            </div>
+          </div>
+          <p class="pc-desc">Perfect for individuals and small projects.</p>
+          <a href="#" class="btn btn-outline w-full">Get started free</a>
+          <ul class="pc-features">
+            <li><span class="pf-check">✓</span> 500 workflow runs / month</li>
+            <li><span class="pf-check">✓</span> 3 active workflows</li>
+            <li><span class="pf-check">✓</span> 5 integrations</li>
+            <li><span class="pf-check">✓</span> 1 AI agent</li>
+            <li><span class="pf-check">✓</span> Community support</li>
+          </ul>
+        </div>
+        <div class="price-card price-card-popular">
+          <div class="pc-popular-badge">Most popular</div>
+          <div class="pc-header">
+            <span class="pc-plan">Pro</span>
+            <div class="pc-price">
+              <span class="pc-amount" data-monthly="$49" data-annual="$39">$49</span>
+              <span class="pc-period">/ month</span>
+            </div>
+          </div>
+          <p class="pc-desc">For growing teams that need power and flexibility.</p>
+          <a href="#" class="btn btn-primary w-full">Start free trial</a>
+          <ul class="pc-features">
+            <li><span class="pf-check">✓</span> 50,000 workflow runs / month</li>
+            <li><span class="pf-check">✓</span> Unlimited workflows</li>
+            <li><span class="pf-check">✓</span> 50+ integrations</li>
+            <li><span class="pf-check">✓</span> 10 AI agents</li>
+            <li><span class="pf-check">✓</span> Custom dashboards</li>
+            <li><span class="pf-check">✓</span> Priority support</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <div class="pc-header">
+            <span class="pc-plan">Enterprise</span>
+            <div class="pc-price">
+              <span class="pc-amount" data-monthly="Custom" data-annual="Custom">Custom</span>
+            </div>
+          </div>
+          <p class="pc-desc">For large organizations with advanced requirements.</p>
+          <a href="#" class="btn btn-outline w-full">Talk to sales</a>
+          <ul class="pc-features">
+            <li><span class="pf-check">✓</span> Unlimited everything</li>
+            <li><span class="pf-check">✓</span> 200+ integrations</li>
+            <li><span class="pf-check">✓</span> Unlimited AI agents</li>
+            <li><span class="pf-check">✓</span> SSO & SAML</li>
+            <li><span class="pf-check">✓</span> SLA guarantee</li>
+            <li><span class="pf-check">✓</span> Dedicated success manager</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-section">
+    <div class="cta-glow"></div>
+    <div class="container cta-inner">
+      <h2 class="cta-title">Ready to automate your<br /><span class="gradient-text">entire workflow?</span></h2>
+      <p class="cta-sub">Join 10,000+ teams already using FusionAI to save time, reduce errors, and scale faster.</p>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-primary btn-lg">Get started free →</a>
+        <a href="#" class="btn btn-ghost btn-lg">Talk to us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">FusionAI</span>
+        </a>
+        <p>Intelligent automation for<br />modern teams.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub">⊞</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="fl-col">
+          <strong>Product</strong>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Changelog</a>
+          <a href="#">Roadmap</a>
+        </div>
+        <div class="fl-col">
+          <strong>Solutions</strong>
+          <a href="#">Marketing</a>
+          <a href="#">Sales</a>
+          <a href="#">Operations</a>
+          <a href="#">Engineering</a>
+        </div>
+        <div class="fl-col">
+          <strong>Resources</strong>
+          <a href="#">Documentation</a>
+          <a href="#">Blog</a>
+          <a href="#">Tutorials</a>
+          <a href="#">Status</a>
+        </div>
+        <div class="fl-col">
+          <strong>Company</strong>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2025 FusionAI. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
